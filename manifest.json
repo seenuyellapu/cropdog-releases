@@ -1,11 +1,11 @@
 {
  "latestWin": {
-  "version": "1.2.45",
-  "notes": "Crops now look past props like ladders and chairs, so the child stays centered and the room stays out.",
-  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.45-win/CropDog-1.2.45-win-x64.zip",
-  "size": 190048334,
-  "sha256": "a224071d7b7e1a57c63506b9afd0e86a1eeefd666769898953f41721623fffc6",
-  "published": "2026-12-16T02:57:02.604Z"
+  "version": "1.2.46",
+  "notes": "Culling: CropDog now skips side profiles, hidden faces and dark frames, and never skips a smiling child for squinting.",
+  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.46-win/CropDog-1.2.46-win-x64.zip",
+  "size": 190060274,
+  "sha256": "ffce91a6b8b7b2192cf30cbf6a56872edc3eb424c4d0e9d523bb3c971aa7f214",
+  "published": "2026-12-19T14:45:16.064Z"
  },
  "latest": {
   "version": "1.2.46",
@@ -16,10 +16,10 @@
   "published": "2026-12-19T03:34:53.605Z"
  },
  "latestWinInstaller": {
-  "version": "1.2.45",
-  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.45-win/CropDog-Setup-1.2.45.exe",
-  "size": 132444760,
-  "sha256": "46710495da9ea7a98b58cf42233a7cc30a01c9da1f3aed22a03364780a64f5d4",
-  "published": "2026-12-16T02:57:02.604Z"
+  "version": "1.2.46",
+  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.46-win/CropDog-Setup-1.2.46.exe",
+  "size": 132438760,
+  "sha256": "1e9e485f441cbe2f98ffdca4e78a861d56e9810e70cd8050f89d883d3e70e7fc",
+  "published": "2026-12-19T14:45:16.064Z"
  }
 }
