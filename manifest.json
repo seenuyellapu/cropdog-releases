@@ -8,12 +8,12 @@
   "published": "2026-12-19T14:45:16.064Z"
  },
  "latest": {
-  "version": "1.2.46",
-  "notes": "Culling: CropDog now skips side profiles, hidden faces and dark frames, and never skips a smiling child for squinting.",
-  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/v1.2.46/CropDog-1.2.46-mac-arm64.zip",
-  "size": 160421568,
-  "sha256": "b7c23da83b498522a745de661d60018e15a29027cb095736bedfdb788906c8f4",
-  "published": "2026-12-19T03:34:53.605Z"
+  "version": "1.2.47",
+  "notes": "Cull photos, rebuilt: every child found first, faces read straight-on, one measure for open eyes. Each photo takes a little longer.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.47/CropDog-1.2.47-mac-arm64.zip",
+  "size": 160437665,
+  "sha256": "538f0fd25079f50c8b447a06062f4a06d2fccab90f22cd554ae0d843978907ac",
+  "published": "2026-12-21T05:41:36.697Z"
  },
  "latestWinInstaller": {
   "version": "1.2.46",
