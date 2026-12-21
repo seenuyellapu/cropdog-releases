@@ -1,11 +1,11 @@
 {
  "latestWin": {
-  "version": "1.2.46",
-  "notes": "Culling: CropDog now skips side profiles, hidden faces and dark frames, and never skips a smiling child for squinting.",
-  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.46-win/CropDog-1.2.46-win-x64.zip",
-  "size": 190060274,
-  "sha256": "ffce91a6b8b7b2192cf30cbf6a56872edc3eb424c4d0e9d523bb3c971aa7f214",
-  "published": "2026-12-19T14:45:16.064Z"
+  "version": "1.2.47",
+  "notes": "Cull photos, rebuilt: every child found first, faces read straight-on, one measure for open eyes. Each photo takes a little longer.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.47/CropDog-1.2.47-win-x64.zip",
+  "size": 190075824,
+  "sha256": "c7e5fad44085249cb4d0a7c3534c1a2a186d031f6315f2c305a977a8d5513a2c",
+  "published": "2026-12-21T06:12:41.470302Z"
  },
  "latest": {
   "version": "1.2.47",
@@ -16,10 +16,10 @@
   "published": "2026-12-21T05:41:36.697Z"
  },
  "latestWinInstaller": {
-  "version": "1.2.46",
-  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.46-win/CropDog-Setup-1.2.46.exe",
-  "size": 132438760,
-  "sha256": "1e9e485f441cbe2f98ffdca4e78a861d56e9810e70cd8050f89d883d3e70e7fc",
-  "published": "2026-12-19T14:45:16.064Z"
+  "version": "1.2.47",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.47/CropDog-Setup-1.2.47.exe",
+  "size": 132420048,
+  "sha256": "ef07cb59c7ee1f1ab2386aba4074c5054dc290b4d6c41e7fe62ac679ebba4111",
+  "published": "2026-12-21T06:12:41.470302Z"
  }
 }
