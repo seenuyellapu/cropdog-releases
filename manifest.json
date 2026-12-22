@@ -8,12 +8,12 @@
   "published": "2026-12-22T02:08:36.750740Z"
  },
  "latest": {
-  "version": "1.2.48",
-  "notes": "Looking away: eyes turned off the camera now gray out, even when the head is not. Small files crop at their own size.",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.48/CropDog-1.2.48-mac-arm64.zip",
-  "size": 160439299,
-  "sha256": "e04aa1856998d25fe5505e5297eeba198f8e34a46a94e5f614e3a5a4a2150c68",
-  "published": "2026-12-22T01:44:45.294Z"
+  "version": "1.2.49",
+  "notes": "Faster on hard photos. Small files are read at full size before cropping.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.49/CropDog-1.2.49-mac-arm64.zip",
+  "size": 160447971,
+  "sha256": "2c20bffa37555752622ca7d1e3efd69d5fb13288d9aa1ac2c88187b3f644373e",
+  "published": "2026-12-22T19:45:04.949Z"
  },
  "latestWinInstaller": {
   "version": "1.2.48",
