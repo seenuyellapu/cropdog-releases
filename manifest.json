@@ -1,11 +1,11 @@
 {
  "latestWin": {
-  "version": "1.2.47",
-  "notes": "Cull photos, rebuilt: every child found first, faces read straight-on, one measure for open eyes. Each photo takes a little longer.",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.47/CropDog-1.2.47-win-x64.zip",
-  "size": 190075824,
-  "sha256": "c7e5fad44085249cb4d0a7c3534c1a2a186d031f6315f2c305a977a8d5513a2c",
-  "published": "2026-12-21T06:12:41.470302Z"
+  "version": "1.2.48",
+  "notes": "Looking away: eyes turned off the camera now gray out, even when the head is not. Small files crop at their own size.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.48/CropDog-1.2.48-win-x64.zip",
+  "size": 190077458,
+  "sha256": "f04dc4655f6586a1c7f393d2cf419b0176faa92d5be9792f1c794f3bfa00dffd",
+  "published": "2026-12-22T02:08:36.750740Z"
  },
  "latest": {
   "version": "1.2.48",
@@ -16,10 +16,10 @@
   "published": "2026-12-22T01:44:45.294Z"
  },
  "latestWinInstaller": {
-  "version": "1.2.47",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.47/CropDog-Setup-1.2.47.exe",
-  "size": 132420048,
-  "sha256": "ef07cb59c7ee1f1ab2386aba4074c5054dc290b4d6c41e7fe62ac679ebba4111",
-  "published": "2026-12-21T06:12:41.470302Z"
+  "version": "1.2.48",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.48/CropDog-Setup-1.2.48.exe",
+  "size": 132460928,
+  "sha256": "8c705ec2b8d165d0430ef781f95d13729bd21a4ae330f0a6bf31c8b9b92bb27a",
+  "published": "2026-12-22T02:08:36.750740Z"
  }
 }
