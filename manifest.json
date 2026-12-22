@@ -8,12 +8,12 @@
   "published": "2026-12-21T06:12:41.470302Z"
  },
  "latest": {
-  "version": "1.2.47",
-  "notes": "Cull photos, rebuilt: every child found first, faces read straight-on, one measure for open eyes. Each photo takes a little longer.",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.47/CropDog-1.2.47-mac-arm64.zip",
-  "size": 160437665,
-  "sha256": "538f0fd25079f50c8b447a06062f4a06d2fccab90f22cd554ae0d843978907ac",
-  "published": "2026-12-21T05:41:36.697Z"
+  "version": "1.2.48",
+  "notes": "Looking away: eyes turned off the camera now gray out, even when the head is not. Small files crop at their own size.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.48/CropDog-1.2.48-mac-arm64.zip",
+  "size": 160439299,
+  "sha256": "e04aa1856998d25fe5505e5297eeba198f8e34a46a94e5f614e3a5a4a2150c68",
+  "published": "2026-12-22T01:44:45.294Z"
  },
  "latestWinInstaller": {
   "version": "1.2.47",
