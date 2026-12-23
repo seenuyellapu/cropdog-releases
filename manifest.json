@@ -8,12 +8,12 @@
   "published": "2026-12-23T17:39:51.751387Z"
  },
  "latest": {
-  "version": "1.2.50",
-  "notes": "Files CropDog can't read are now marked \"Can't read\" with the reason.",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.50/CropDog-1.2.50-mac-arm64.zip",
-  "size": 160453651,
-  "sha256": "741e0a05e36eec14af0b0b4722004cef72c6cd7ee9c04272d9ac5a2226ffdd27",
-  "published": "2026-12-23T17:15:15.164Z"
+  "version": "1.2.51",
+  "notes": "New in Export: Send crops to DP2.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.51/CropDog-1.2.51-mac-arm64.zip",
+  "size": 160460474,
+  "sha256": "bec22831abdf5c358e6fc9d16228cdc168b25685f7a0641308e23739b87553e3",
+  "published": "2026-12-23T20:39:52.876Z"
  },
  "latestWinInstaller": {
   "version": "1.2.50",
