@@ -8,12 +8,12 @@
   "published": "2026-12-22T20:06:35.645761Z"
  },
  "latest": {
-  "version": "1.2.49",
-  "notes": "Faster on hard photos. Small files are read at full size before cropping.",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.49/CropDog-1.2.49-mac-arm64.zip",
-  "size": 160447971,
-  "sha256": "2c20bffa37555752622ca7d1e3efd69d5fb13288d9aa1ac2c88187b3f644373e",
-  "published": "2026-12-22T19:45:04.949Z"
+  "version": "1.2.50",
+  "notes": "Files CropDog can't read are now marked \"Can't read\" with the reason.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.50/CropDog-1.2.50-mac-arm64.zip",
+  "size": 160453651,
+  "sha256": "741e0a05e36eec14af0b0b4722004cef72c6cd7ee9c04272d9ac5a2226ffdd27",
+  "published": "2026-12-23T17:15:15.164Z"
  },
  "latestWinInstaller": {
   "version": "1.2.49",
