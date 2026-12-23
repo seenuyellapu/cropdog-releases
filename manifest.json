@@ -1,11 +1,11 @@
 {
  "latestWin": {
-  "version": "1.2.50",
-  "notes": "Files CropDog can't read are now marked \"Can't read\" with the reason.",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.50/CropDog-1.2.50-win-x64.zip",
-  "size": 190090701,
-  "sha256": "f9baa04da5cd798e3b3e46b409504f57fd2f286a7dd68a105dfdd3895c11b230",
-  "published": "2026-12-23T17:39:51.751387Z"
+  "version": "1.2.51",
+  "notes": "New in Export: Send crops to DP2.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.51/CropDog-1.2.51-win-x64.zip",
+  "size": 190097477,
+  "sha256": "3d85e2cd0ef1b0654b5df490d79b963bf0470309b523decc61b38c4a9bf1004f",
+  "published": "2026-12-23T21:06:07.179440Z"
  },
  "latest": {
   "version": "1.2.51",
@@ -16,10 +16,10 @@
   "published": "2026-12-23T20:39:52.876Z"
  },
  "latestWinInstaller": {
-  "version": "1.2.50",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.50/CropDog-Setup-1.2.50.exe",
-  "size": 132462448,
-  "sha256": "883d96a98132dc384d4f7e6c833b9b6d4354a6551036faea9585e0bfaaa5172b",
-  "published": "2026-12-23T17:39:51.751387Z"
+  "version": "1.2.51",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.51/CropDog-Setup-1.2.51.exe",
+  "size": 132465992,
+  "sha256": "0d36aca116a2c38f92f1298f6715d233032a79970cb4a3be012cee14c2bfc1fc",
+  "published": "2026-12-23T21:06:07.179440Z"
  }
 }
