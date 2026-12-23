@@ -1,11 +1,11 @@
 {
  "latestWin": {
-  "version": "1.2.49",
-  "notes": "Faster on hard photos. Small files are read at full size before cropping.",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.49/CropDog-1.2.49-win-x64.zip",
-  "size": 190085730,
-  "sha256": "3bdaa9bcdd2cafee04c726e8dcee742ad56b2901dcd8bd33289b9bc0ceb4949c",
-  "published": "2026-12-22T20:06:35.645761Z"
+  "version": "1.2.50",
+  "notes": "Files CropDog can't read are now marked \"Can't read\" with the reason.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.50/CropDog-1.2.50-win-x64.zip",
+  "size": 190090701,
+  "sha256": "f9baa04da5cd798e3b3e46b409504f57fd2f286a7dd68a105dfdd3895c11b230",
+  "published": "2026-12-23T17:39:51.751387Z"
  },
  "latest": {
   "version": "1.2.50",
@@ -16,10 +16,10 @@
   "published": "2026-12-23T17:15:15.164Z"
  },
  "latestWinInstaller": {
-  "version": "1.2.49",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.49/CropDog-Setup-1.2.49.exe",
-  "size": 132467920,
-  "sha256": "19918a85d2109e0c21f0c00fafe480b3db5e674309f0db09a753effe0d5f0553",
-  "published": "2026-12-22T20:06:35.645761Z"
+  "version": "1.2.50",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.50/CropDog-Setup-1.2.50.exe",
+  "size": 132462448,
+  "sha256": "883d96a98132dc384d4f7e6c833b9b6d4354a6551036faea9585e0bfaaa5172b",
+  "published": "2026-12-23T17:39:51.751387Z"
  }
 }
