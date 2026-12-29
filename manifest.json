@@ -8,12 +8,12 @@
   "published": "2026-12-27T19:28:12.068326Z"
  },
  "latest": {
-  "version": "1.2.52",
-  "notes": "New crop shape 3:4, and a tidier Export screen.",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.52/CropDog-1.2.52-mac-arm64.zip",
-  "size": 160462107,
-  "sha256": "86c51d436c23c264782c2ebaabce83c74cb835fdf54203bee1889ccbce09e1c7",
-  "published": "2026-12-27T19:04:12.839Z"
+  "version": "1.2.53",
+  "notes": "Babies lying across the frame now get a proper crop.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.53/CropDog-1.2.53-mac-arm64.zip",
+  "size": 160474945,
+  "sha256": "613311577ead95dd213ac5bb79bd94fba09f79f1502548e240a62b20ba13e3a8",
+  "published": "2026-12-29T03:44:35.276Z"
  },
  "latestWinInstaller": {
   "version": "1.2.52",
