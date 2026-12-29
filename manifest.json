@@ -1,11 +1,11 @@
 {
  "latestWin": {
-  "version": "1.2.52",
-  "notes": "New crop shape 3:4, and a tidier Export screen.",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.52/CropDog-1.2.52-win-x64.zip",
-  "size": 190098665,
-  "sha256": "5b3664ecadc7cf3788c74ef761753ed5d3724887cd3117785a295df5412fbc73",
-  "published": "2026-12-27T19:28:12.068326Z"
+  "version": "1.2.53",
+  "notes": "Babies lying across the frame now get a proper crop.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.53/CropDog-1.2.53-win-x64.zip",
+  "size": 190111206,
+  "sha256": "8293bc377be263fb3279dcfeb655aa2d14168fc411fa8bd2830f7d97f478d8a3",
+  "published": "2026-12-29T04:09:12.160531Z"
  },
  "latest": {
   "version": "1.2.53",
@@ -16,10 +16,10 @@
   "published": "2026-12-29T03:44:35.276Z"
  },
  "latestWinInstaller": {
-  "version": "1.2.52",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.52/CropDog-Setup-1.2.52.exe",
-  "size": 132469592,
-  "sha256": "429ff198bf41d41418d8f00d0f788080d3c4793515d97c86fb6b2a4cc1eb225b",
-  "published": "2026-12-27T19:28:12.068326Z"
+  "version": "1.2.53",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.53/CropDog-Setup-1.2.53.exe",
+  "size": 132475696,
+  "sha256": "56cca289663bcd229713c23f3c6932a59f154f55a2bb2936b00f9a1f9d261d7a",
+  "published": "2026-12-29T04:09:12.160531Z"
  }
 }
