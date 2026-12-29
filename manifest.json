@@ -8,12 +8,12 @@
   "published": "2026-12-29T04:09:12.160531Z"
  },
  "latest": {
-  "version": "1.2.53",
-  "notes": "Babies lying across the frame now get a proper crop.",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.53/CropDog-1.2.53-mac-arm64.zip",
-  "size": 160474945,
-  "sha256": "613311577ead95dd213ac5bb79bd94fba09f79f1502548e240a62b20ba13e3a8",
-  "published": "2026-12-29T03:44:35.276Z"
+  "version": "1.2.54",
+  "notes": "Hands and feet are kept inside the crop.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.54/CropDog-1.2.54-mac-arm64.zip",
+  "size": 160476553,
+  "sha256": "6615326654eed864d24a9c3927bc87d494a48e7c0e25e71a10a93d3bd78ab6ad",
+  "published": "2026-12-29T06:52:34.642Z"
  },
  "latestWinInstaller": {
   "version": "1.2.53",
