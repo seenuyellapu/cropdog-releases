@@ -1,25 +1,25 @@
 {
-  "latestWin": {
-    "version": "1.2.54",
-    "notes": "Hands and feet are kept inside the crop.",
-    "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.54/CropDog-1.2.54-win-x64.zip",
-    "size": 190112713,
-    "sha256": "e840189f33a63a315dda441e1fb4b437abb9ef7e3e1ca97892fb5648de229bd3",
-    "published": "2026-12-29T07:57:44.945685Z"
-  },
-  "latest": {
-    "version": "1.2.54",
-    "notes": "Hands and feet are kept inside the crop.",
-    "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.54/CropDog-1.2.54-mac-arm64.zip",
-    "size": 160476553,
-    "sha256": "6615326654eed864d24a9c3927bc87d494a48e7c0e25e71a10a93d3bd78ab6ad",
-    "published": "2026-12-29T06:52:34.642Z"
-  },
-  "latestWinInstaller": {
-    "version": "1.2.54",
-    "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.54/CropDog-Setup-1.2.54.exe",
-    "size": 132484968,
-    "sha256": "bc0fe1c9c1667c3509301f405c4a07df854515fb189b6991c98089d1ba541b26",
-    "published": "2026-12-29T07:57:44.945685Z"
-  }
+ "latestWin": {
+  "version": "1.2.54",
+  "notes": "Hands and feet are kept inside the crop.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.54/CropDog-1.2.54-win-x64.zip",
+  "size": 190112713,
+  "sha256": "e840189f33a63a315dda441e1fb4b437abb9ef7e3e1ca97892fb5648de229bd3",
+  "published": "2026-12-29T07:57:44.945685Z"
+ },
+ "latest": {
+  "version": "1.2.55",
+  "notes": "A shoe cut by the camera no longer ends the crop.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.55/CropDog-1.2.55-mac-arm64.zip",
+  "size": 161857782,
+  "sha256": "47b742b3d9b766c51730acad9e14e5bf829c982253939906339f4e25c3373545",
+  "published": "2026-12-30T06:50:34.627Z"
+ },
+ "latestWinInstaller": {
+  "version": "1.2.54",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.54/CropDog-Setup-1.2.54.exe",
+  "size": 132484968,
+  "sha256": "bc0fe1c9c1667c3509301f405c4a07df854515fb189b6991c98089d1ba541b26",
+  "published": "2026-12-29T07:57:44.945685Z"
+ }
 }
