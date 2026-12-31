@@ -1,25 +1,25 @@
 {
  "latestWin": {
-  "version": "1.2.55",
-  "notes": "A shoe cut by the camera no longer ends the crop.",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.55/CropDog-1.2.55-win-x64.zip",
-  "size": 191488090,
-  "sha256": "f59efe56a603ceedd557b9b80b2825af63082523f76e86441a0632ab3429ecf4",
-  "published": "2026-12-30T07:17:10.995Z"
+  "version": "1.2.56",
+  "notes": "CropDog starts faster and uses half the memory on Mac.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.56/CropDog-1.2.56-win-x64.zip",
+  "size": 191498683,
+  "sha256": "cabdfaa7653627d56773aa45f4e24e2f6881c8eaee8acb12aa5de13317f86fc9",
+  "published": "2026-12-31T17:00:59.833Z"
  },
  "latest": {
-  "version": "1.2.55",
-  "notes": "A shoe cut by the camera no longer ends the crop.",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.55/CropDog-1.2.55-mac-arm64.zip",
-  "size": 161857782,
-  "sha256": "47b742b3d9b766c51730acad9e14e5bf829c982253939906339f4e25c3373545",
-  "published": "2026-12-30T06:50:34.627Z"
+  "version": "1.2.56",
+  "notes": "CropDog starts faster and uses half the memory on Mac.",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.56/CropDog-1.2.56-mac-arm64.zip",
+  "size": 161870709,
+  "sha256": "c677b26266b57789bfa556af4484ee0581574b5d9ae4cbf52224488091360b4b",
+  "published": "2026-12-31T17:00:59.833Z"
  },
  "latestWinInstaller": {
-  "version": "1.2.55",
-  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.55/CropDog-Setup-1.2.55.exe",
-  "size": 133840032,
-  "sha256": "de77a7d12ae8a34ab6ea90fcaa06c1460ca6e9773ae7e8f459f017dcb8748073",
-  "published": "2026-12-30T07:17:10.995Z"
+  "version": "1.2.56",
+  "url": "https://github.com/seenuyellapu/cropdog-releases/releases/download/v1.2.56/CropDog-Setup-1.2.56.exe",
+  "size": 133856520,
+  "sha256": "4cb9437292fe7caec5f1faf1f1b39643a1851959f06daf989c650064b495e3a5",
+  "published": "2026-12-31T17:00:59.833Z"
  }
 }
